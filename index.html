@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Shreyaa - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Continuous Dots Trail -->
+    <div class="cursor-main"></div>
+    <div class="cursor-trail-container"></div>
+    
+    <!-- Engineering Background Elements -->
+    <div class="engineering-bg">
+        <!-- AI Prompt Terminal -->
+        <div class="ai-terminal">
+            <div class="terminal-header">
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-dot"></span>
+                <span class="terminal-title">AI Prompt Processor</span>
+            </div>
+            <div class="terminal-content">
+                <div class="terminal-line"><span class="prompt">$</span> <span class="typing-text"></span><span class="cursor-blink">|</span></div>
+            </div>
+        </div>
+        
+        <!-- GPU Monitor -->
+        <div class="gpu-monitor">
+            <div class="monitor-header">GPU Performance</div>
+            <div class="gpu-bars">
+                <div class="gpu-bar-container">
+                    <div class="gpu-label">GPU 0</div>
+                    <div class="gpu-bar">
+                        <div class="gpu-fill" data-usage="78"></div>
+                    </div>
+                    <div class="gpu-percent">78%</div>
+                </div>
+                <div class="gpu-bar-container">
+                    <div class="gpu-label">GPU 1</div>
+                    <div class="gpu-bar">
+                        <div class="gpu-fill" data-usage="65"></div>
+                    </div>
+                    <div class="gpu-percent">65%</div>
+                </div>
+                <div class="gpu-bar-container">
+                    <div class="gpu-label">VRAM</div>
+                    <div class="gpu-bar">
+                        <div class="gpu-fill" data-usage="82"></div>
+                    </div>
+                    <div class="gpu-percent">82%</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Code Snippets Floating -->
+        <div class="code-snippets">
+            <div class="code-snippet">function build() {</div>
+            <div class="code-snippet">const ai = new AI();</div>
+            <div class="code-snippet">async process() {</div>
+            <div class="code-snippet">import { GPU } from 'core';</div>
+            <div class="code-snippet">class Engine {</div>
+            <div class="code-snippet">return innovation;</div>
+        </div>
+        
+        <!-- Circuit Pattern -->
+        <div class="circuit-pattern"></div>
+        
+        <!-- Matrix Code Rain -->
+        <canvas id="matrix-canvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Shreyaa</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-text="Home">Home</a></li>
+                <li><a href="#journey" class="nav-link" data-text="Journey">Journey</a></li>
+                <li><a href="#builds" class="nav-link" data-text="Builds">Builds</a></li>
+                <li><a href="#adventures" class="nav-link" data-text="Adventures">Adventures</a></li>
+                <li><a href="#knowledge" class="nav-link" data-text="Knowledge">Knowledge</a></li>
+                <li><a href="#connect" class="nav-link" data-text="Connect">Connect</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-grid">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-text">2nd Year CSE (AI & ML) Student | PES College of Engineering</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line-1">Hi, I'm</span>
+                    <span class="title-line-2">Shreyaa</span>
+                </h1>
+                <div class="hero-stats">
+                    <div class="mini-stat">
+                        <div class="mini-stat-number" data-target="8">0</div>
+                        <div class="mini-stat-label">Projects</div>
+                    </div>
+                    <div class="mini-stat">
+                        <div class="mini-stat-number" data-target="4">0</div>
+                        <div class="mini-stat-label">Hackathons</div>
+                    </div>
+                    <div class="mini-stat">
+                        <div class="mini-stat-number" data-target="12">0</div>
+                        <div class="mini-stat-label">Certificates</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-frame">
+                    <a href="https://www.linkedin.com/in/shreyaa270306" target="_blank" class="profile-image-link">
+                        <img src="profile.png" alt="Shreyaa" class="profile-image">
+                    </a>
+                    <div class="frame-decoration frame-1"></div>
+                    <div class="frame-decoration frame-2"></div>
+                    <div class="frame-decoration frame-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Journey Section (About) -->
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">The Journey</h2>
+            </div>
+            <div class="journey-content">
+                <div class="journey-text">
+                    <p class="journey-intro">
+                        I am a second-year Computer Science Engineering (AI & ML) student at PES College of Engineering 
+                        with a strong interest in solving real-world problems using technology. I enjoy working on 
+                        challenging tasks where I can think independently and come up with practical solutions.
+                    </p>
+                    <p>
+                        I am known for my quick problem-solving skills and creative thinking. I like breaking down 
+                        complex problems into simple, efficient solutions and learning by experimenting rather than 
+                        just following instructions. I actively explore new technologies and apply them through 
+                        hands-on projects.
+                    </p>
+                    <p>
+                        I am continuously looking for opportunities that help me improve my technical skills, push 
+                        my limits, and grow as an engineer who builds meaningful and useful solutions. From AI-powered 
+                        healthcare platforms to smart IoT solutions, each project teaches me something new.
+                    </p>
+                </div>
+                <div class="journey-visual">
+                    <div class="journey-card">
+                        <div class="card-icon"><i class="fas fa-users"></i></div>
+                        <h3>GDSC Core Team</h3>
+                        <p>Core Technical Team Member at Google Developer Student Club - Contributing to technical initiatives</p>
+                    </div>
+                    <div class="journey-card">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Tech Fest Organizer</h3>
+                        <p>Backend Core Team Member - Organized and executed two successful technical events</p>
+                    </div>
+                    <div class="journey-card">
+                        <div class="card-icon"><i class="fas fa-brain"></i></div>
+                        <h3>AI Tech Club</h3>
+                        <p>Technical Team Member - Participated in AI-focused activities and project support</p>
+                    </div>
+                </div>
+                <div class="journey-additional">
+                    <p><strong>Additional Experience:</strong> Freelance Web Developer (built websites for school and hospital), Graphic Designer & National Ambassador for Digital Magazine</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Builds Section (Projects) -->
+    <section id="builds" class="builds">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Recent Builds</h2>
+            </div>
+            <div class="builds-grid">
+                <div class="build-card">
+                    <div class="build-number">01</div>
+                    <div class="build-content">
+                        <h3 class="build-title">ArogyaConnect</h3>
+                        <p class="build-description">AI-enabled healthcare platform for emergency support and accessibility. Achieved Top 105 nationally in Google Solution Challenge.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">AI/ML</span>
+                            <span class="build-tag">Healthcare</span>
+                            <span class="build-tag">Python</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="build-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">02</div>
+                    <div class="build-content">
+                        <h3 class="build-title">ExpoConnect</h3>
+                        <p class="build-description">Hackathon winner - Smart expo navigation and assistance system for real-time visitor support.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Web Dev</span>
+                            <span class="build-tag">IoT</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">03</div>
+                    <div class="build-content">
+                        <h3 class="build-title">EduSync</h3>
+                        <p class="build-description">SIH college-level qualifier - Education platform to improve digital coordination and learning workflows.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Web Dev</span>
+                            <span class="build-tag">Firebase</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">04</div>
+                    <div class="build-content">
+                        <h3 class="build-title">Music Trend Analysis</h3>
+                        <p class="build-description">Data analytics and ML project using real-world music data to predict hit/flop trends.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Python</span>
+                            <span class="build-tag">ML</span>
+                            <span class="build-tag">Data Science</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">05</div>
+                    <div class="build-content">
+                        <h3 class="build-title">Eco Pulse</h3>
+                        <p class="build-description">HackSprint 5.0 project - Web platform for responsible e-waste collection and recycler connectivity.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Web Dev</span>
+                            <span class="build-tag">Green Tech</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">06</div>
+                    <div class="build-content">
+                        <h3 class="build-title">VAYU</h3>
+                        <p class="build-description">Low-cost, eco-friendly air purification solution focused on indoor air quality improvement.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">IoT</span>
+                            <span class="build-tag">Arduino</span>
+                            <span class="build-tag">Hardware</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">07</div>
+                    <div class="build-content">
+                        <h3 class="build-title">Ocean Pollution Tracking</h3>
+                        <p class="build-description">AI mini project for tag-based analysis and tracking of ocean pollution data.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Python</span>
+                            <span class="build-tag">AI</span>
+                            <span class="build-tag">Data Analysis</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="build-card">
+                    <div class="build-number">08</div>
+                    <div class="build-content">
+                        <h3 class="build-title">IoT Smart Dustbin</h3>
+                        <p class="build-description">Arduino-based smart dustbin project involving sensor integration and automation.</p>
+                        <div class="build-tags">
+                            <span class="build-tag">Arduino</span>
+                            <span class="build-tag">IoT</span>
+                            <span class="build-tag">Sensors</span>
+                        </div>
+                        <div class="build-links">
+                            <a href="https://github.com/shreyaa-27" target="_blank" class="build-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adventures Section (Hackathons & Events) -->
+    <section id="adventures" class="adventures">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Adventures</h2>
+                <p class="section-subtitle">Hackathons, competitions, and tech events</p>
+            </div>
+            <div class="adventures-container">
+                <div class="adventure-item">
+                    <div class="adventure-year">2024</div>
+                    <div class="adventure-content">
+                        <div class="adventure-badge">Top 105 <i class="fas fa-plus"></i></div>
+                        <h3 class="adventure-title">Google Solution Challenge</h3>
+                        <p class="adventure-description">ArogyaConnect - AI-enabled healthcare platform achieved Top 105 nationally. Built solution for emergency support and accessibility using AI/ML technologies.</p>
+                        <div class="adventure-meta">
+                            <span><i class="fas fa-trophy"></i> Top 105 National</span>
+                            <span><i class="fas fa-heartbeat"></i> Healthcare</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adventure-item">
+                    <div class="adventure-year">2024</div>
+                    <div class="adventure-content">
+                        <div class="adventure-badge">Winner <i class="fas fa-plus"></i></div>
+                        <h3 class="adventure-title">ExpoConnect Hackathon</h3>
+                        <p class="adventure-description">Built a smart expo navigation and assistance system for real-time visitor support. Won the hackathon with innovative IoT and web technologies.</p>
+                        <div class="adventure-meta">
+                            <span><i class="fas fa-trophy"></i> Winner</span>
+                            <span><i class="fas fa-map-marked-alt"></i> Navigation System</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adventure-item">
+                    <div class="adventure-year">2024</div>
+                    <div class="adventure-content">
+                        <div class="adventure-badge">Qualifier <i class="fas fa-plus"></i></div>
+                        <h3 class="adventure-title">Smart India Hackathon (SIH)</h3>
+                        <p class="adventure-description">EduSync - Education platform qualified at college level. Improved digital coordination and learning workflows for educational institutions.</p>
+                        <div class="adventure-meta">
+                            <span><i class="fas fa-graduation-cap"></i> College Level Qualifier</span>
+                            <span><i class="fas fa-laptop-code"></i> Education Tech</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="adventure-item">
+                    <div class="adventure-year">2024</div>
+                    <div class="adventure-content">
+                        <div class="adventure-badge">Participant <i class="fas fa-plus"></i></div>
+                        <h3 class="adventure-title">HackSprint 5.0</h3>
+                        <p class="adventure-description">Eco Pulse - Web platform for responsible e-waste collection and recycler connectivity. Focused on sustainable technology and green skilling.</p>
+                        <div class="adventure-meta">
+                            <span><i class="fas fa-leaf"></i> Green Tech</span>
+                            <span><i class="fas fa-recycle"></i> E-Waste</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Section (Certificates) -->
+    <section id="knowledge" class="knowledge">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Knowledge Base</h2>
+                <p class="section-subtitle">Courses and certifications completed</p>
+            </div>
+            <div class="knowledge-grid">
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">AI For Everyone</h3>
+                    <p class="knowledge-provider">DeepLearning.AI (Andrew Ng)</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Getting Started with AWS Generative AI for Developers</h3>
+                    <p class="knowledge-provider">Amazon Web Services (AWS)</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Microsoft Copilot for Security</h3>
+                    <p class="knowledge-provider">Microsoft</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Generative AI: Introduction and Applications</h3>
+                    <p class="knowledge-provider">IBM</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">NVIDIA: Prompt Engineering and Data Analysis</h3>
+                    <p class="knowledge-provider">Whizlabs</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Introduction to Computer Organization</h3>
+                    <p class="knowledge-provider">International Institute of Information Technology, Hyderabad</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Data Structures</h3>
+                    <p class="knowledge-provider">University of California San Diego</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Intro to Operating Systems 1: Virtualization</h3>
+                    <p class="knowledge-provider">Codio</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">AWS S3 Basics</h3>
+                    <p class="knowledge-provider">Coursera</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Programming for Everybody (Getting Started with Python)</h3>
+                    <p class="knowledge-provider">University of Michigan</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Data Analysis with R Programming</h3>
+                    <p class="knowledge-provider">Google</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">C Programming</h3>
+                    <p class="knowledge-provider">Udemy</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon"><i class="fas fa-certificate"></i></div>
+                    <h3 class="knowledge-title">Data Structures & Algorithms in Python</h3>
+                    <p class="knowledge-provider">Tute Dude</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Experiences and Leadership</h2>
+            </div>
+            <div class="experience-grid">
+                <div class="experience-item">
+                    <div class="experience-icon"><i class="fas fa-users"></i></div>
+                    <div class="experience-content">
+                        <h4 class="experience-title">Core Technical Team Member</h4>
+                        <p class="experience-org">Google Developer Student Club (GDSC)</p>
+                        <p class="experience-desc">Contributed to technical initiatives and collaborative project development</p>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="experience-content">
+                        <h4 class="experience-title">Backend Core Team Member</h4>
+                        <p class="experience-org">College Tech Fest</p>
+                        <p class="experience-desc">Organized and successfully executed two technical events</p>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon"><i class="fas fa-brain"></i></div>
+                    <div class="experience-content">
+                        <h4 class="experience-title">Technical Team Member</h4>
+                        <p class="experience-org">Tachyon</p>
+                        <p class="experience-desc">Participated in AI-focused technical activities and project support</p>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon"><i class="fas fa-code"></i></div>
+                    <div class="experience-content">
+                        <h4 class="experience-title">Freelance Web Developer</h4>
+                        <p class="experience-org">Independent</p>
+                        <p class="experience-desc">Built functional websites for school and hospital based on client requirements</p>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-icon"><i class="fas fa-palette"></i></div>
+                    <div class="experience-content">
+                        <h4 class="experience-title">Graphic Designer & National Ambassador</h4>
+                        <p class="experience-org">Digital Magazine</p>
+                        <p class="experience-desc">Designed digital content and represented the publication at national level</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section (Contact) -->
+    <section id="connect" class="connect">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            
+            <!-- Creative Contact Interface -->
+            <div class="connect-creative">
+                <!-- Left: Interactive Contact Cards -->
+                <div class="contact-cards-container">
+                    <div class="contact-card-wrapper">
+                        <div class="contact-card" data-contact="email">
+                            <div class="card-front">
+                                <div class="card-icon-wrapper">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="card-label">Email</div>
+                                <div class="card-hint">Click to reveal</div>
+                            </div>
+                            <div class="card-back">
+                                <div class="card-back-content">
+                                    <i class="fas fa-envelope"></i>
+                                    <div class="contact-value">shreyaa270306@gmail.com</div>
+                                    <a href="mailto:shreyaa270306@gmail.com" class="contact-action">Send Email <i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-wrapper">
+                        <div class="contact-card" data-contact="location">
+                            <div class="card-front">
+                                <div class="card-icon-wrapper">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="card-label">Location</div>
+                                <div class="card-hint">Click to reveal</div>
+                            </div>
+                            <div class="card-back">
+                                <div class="card-back-content">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <div class="contact-value">PES College of Engineering</div>
+                                    <div class="contact-action">Karnataka, India</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: Social Links with Creative Design -->
+                <div class="social-creative-container">
+                    <div class="social-title">Find Me On</div>
+                    <div class="social-links-creative">
+                        <a href="https://www.linkedin.com/in/shreyaa270306" target="_blank" class="social-link-creative" data-platform="linkedin">
+                            <div class="social-icon-wrapper">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <div class="social-label">LinkedIn</div>
+                            <div class="social-handle">@shreyaa270306</div>
+                        </a>
+                        <a href="https://github.com/shreyaa-27" target="_blank" class="social-link-creative" data-platform="github">
+                            <div class="social-icon-wrapper">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="social-label">GitHub</div>
+                            <div class="social-handle">@shreyaa-27</div>
+                        </a>
+                        <a href="https://www.instagram.com/shreyaa270306" target="_blank" class="social-link-creative" data-platform="instagram">
+                            <div class="social-icon-wrapper">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="social-label">Instagram</div>
+                            <div class="social-handle">@shreyaa270306</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>With the blessings, For the one who believed in possibilities before they existed</p>
+            <p>&copy; 2025 | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
